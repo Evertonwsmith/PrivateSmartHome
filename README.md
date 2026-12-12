@@ -5,12 +5,14 @@ Initial design will be proof of concept for a standalone system I intend to crea
 
 
 # High Overview
+
 Docker Host
  - Eclipse Mosquitto (MQTTS 8883) + Auth
  - Custom Python Engine (Rules and Power/Bandwidth)
  - Web Dashboard (NGinx/UI)
  - Device Bridges (Hue, Wyze..)
  - Logging
+
 Devices
  - Custom (ESP32/Sensors)
  - Commercial Devices (Bulbs/Plugs)
